@@ -1,11 +1,13 @@
+import logoIcon from '../../../../../assets/icons/logo.png';
+
 const Logo = () => {
     return (
-        <a clasName="flex items-center gap-2 text-2xl font-bold text-gray-900" href="/">
-            {/* Coup Logo - using simple text representation */}
-            <div className="flex items-center">
-                <span className="text-3xl">⌐</span>
-                <span className="ml-1">coup.</span>
-            </div>
+        <a 
+            className="flex items-center gap-2 text-gray-900 hover:opacity-80 transition-opacity" 
+            href="/"
+        >
+            <img src={logoIcon} alt="Coup" className="h-8 w-auto" />
+            <span className="font-bold -mb-1" style={{ fontSize: '2rem' }}>coup.</span>
         </a>
     )
 }
