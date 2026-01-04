@@ -3,7 +3,7 @@ import logoIcon from '../../../../../assets/icons/logo.png';
 const Logo = () => {
     return (
         <a 
-            className="flex items-center gap-2 text-gray-900 hover:opacity-80 transition-opacity" 
+            className="flex items-center justify-center gap-2 text-gray-900 hover:opacity-80 transition-opacity" 
             href="/"
         >
             <img src={logoIcon} alt="Coup" className="h-8 w-auto" />
