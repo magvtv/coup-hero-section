@@ -1,0 +1,101 @@
+.hero-content {
+  position: relative;
+  z-index: 10;
+  padding: 4rem 2rem;
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.hero-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* Responsive Typography */
+@media (min-width: 768px) {
+  .hero-heading {
+    font-size: 3.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-heading {
+    font-size: 4.5rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-content {
+    padding: 3rem 1.5rem;
+  }
+  
+  .hero-content-container {
+    gap: 1.5rem;
+  }
+  
+  .hero-heading {
+    font-size: 2rem;
+  }
+}
+
+/* Scroll Indicator */
+.scroll-indicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  cursor: pointer;
+  position: absolute;
+  bottom: 3rem;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: opacity 0.3s ease;
+}
+
+.scroll-indicator:hover {
+  opacity: 0.7;
+}
+
+.scroll-text {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #1a1a1a;
+  margin: 0;
+  letter-spacing: 0.01em;
+}
+
+.scroll-arro-icon {
+  font-size: 1.25rem;
+  color: #1a1a1a;
+  line-height: 1;
+  font-weight: 300;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .scroll-indicator {
+    bottom: 2rem;
+  }
+  
+  .scroll-text {
+    font-size: 0.85rem;
+  }
+
+  .scroll-arrow-icon {
+    font-size: 1.1rem;
+  }
+}
